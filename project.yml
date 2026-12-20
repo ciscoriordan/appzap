@@ -1,0 +1,54 @@
+name: AppZap
+options:
+  deploymentTarget:
+    macOS: "15.0"
+  createIntermediateGroups: true
+configs:
+  Debug: debug
+  Release: release
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.11.0
+targets:
+  AppZap:
+    type: application
+    platform: macOS
+    sources: [AppZap]
+    dependencies:
+      - package: Sparkle
+    info:
+      path: AppZap/Info.plist
+      properties:
+        CFBundleDisplayName: AppZap
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        SUFeedURL: https://appzapuninstaller.com/updates/appcast.xml
+        SUPublicEDKey: $(APPZAP_UPDATE_PUBLIC_KEY)
+        SUAllowsPackageUpdates: false
+        SURequireSignedFeed: true
+        SURequireFeedBundleIdentifier: true
+        SUVerifyUpdateBeforeExtraction: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.motomatic.AppZap
+        PRODUCT_NAME: AppZap
+        ARCHS: arm64
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "8"
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_APP_SANDBOX: NO
+      configs:
+        Release:
+          APPZAP_UPDATE_PUBLIC_KEY: j80nK1T8K6No7ufDCSzNh1ZY4Hpi29OXmk4t/2+PoOs=
+schemes:
+  AppZap:
+    build:
+      targets:
+        AppZap: all

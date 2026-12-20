@@ -1,0 +1,395 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BF06CC45E00D0D994EAE14E /* AppZapApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8B19D6902BAAF59259BA7A9 /* AppZapApp.swift */; };
+		16CE653216CC8DB3AD844430 /* ZapHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B1E40911ACE5267F693605C /* ZapHistoryView.swift */; };
+		2C04195132A40B58547879BC /* UninstallScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = D14195DEFD19D1EA69F6A24B /* UninstallScanner.swift */; };
+		8A9F1C5501790F02BA9D9F12 /* ZapArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C1A28B844D8039CD70B4F5 /* ZapArtwork.swift */; };
+		8E208F7162BA101BB3959D33 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = ADED85A1B04E2A2E4097A667 /* Sparkle */; };
+		B7DAE53870CA1445BCDD037D /* ZapHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A42A3CBA232EEAA30D2050 /* ZapHistory.swift */; };
+		BF9121EF3D904F85BEA0F2E8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C0A452BE17D22A2A4FF0C55E /* Assets.xcassets */; };
+		EB1542C40F4E4D59A1AEC0F9 /* Zap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 879C7EA4FCC478DCF1DECBFC /* Zap.wav */; };
+		F65EA86291444621228CEA6C /* AdminMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443DB5EC3643A43E6574EE65 /* AdminMove.swift */; };
+		F91EF4D3645D7E2991A6DD91 /* WorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6792FBE059CC6F7E69DB13F2 /* WorkspaceView.swift */; };
+		FE7CDCEF8FB6C948F25CBDBC /* PrivilegedJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 920B502F674E794526C9E0EA /* PrivilegedJob.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		23C1A28B844D8039CD70B4F5 /* ZapArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZapArtwork.swift; sourceTree = "<group>"; };
+		443DB5EC3643A43E6574EE65 /* AdminMove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminMove.swift; sourceTree = "<group>"; };
+		5B1E40911ACE5267F693605C /* ZapHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZapHistoryView.swift; sourceTree = "<group>"; };
+		60A3D6987C7E1B6B4EE5A414 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6792FBE059CC6F7E69DB13F2 /* WorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceView.swift; sourceTree = "<group>"; };
+		879C7EA4FCC478DCF1DECBFC /* Zap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Zap.wav; sourceTree = "<group>"; };
+		920B502F674E794526C9E0EA /* PrivilegedJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivilegedJob.swift; sourceTree = "<group>"; };
+		C0A452BE17D22A2A4FF0C55E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C8B19D6902BAAF59259BA7A9 /* AppZapApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppZapApp.swift; sourceTree = "<group>"; };
+		D14195DEFD19D1EA69F6A24B /* UninstallScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallScanner.swift; sourceTree = "<group>"; };
+		D3A42A3CBA232EEAA30D2050 /* ZapHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZapHistory.swift; sourceTree = "<group>"; };
+		E67DDEF53D80960784695E16 /* AppZap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppZap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		32C54A65D8885EBE3111B96A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E208F7162BA101BB3959D33 /* Sparkle in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		299ACBA026A8B237FAF4F443 = {
+			isa = PBXGroup;
+			children = (
+				D8AB68CEBCE67DFC1DCFBCBD /* AppZap */,
+				6BF813D61F4C1ED288251A54 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6BF813D61F4C1ED288251A54 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E67DDEF53D80960784695E16 /* AppZap.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D8AB68CEBCE67DFC1DCFBCBD /* AppZap */ = {
+			isa = PBXGroup;
+			children = (
+				443DB5EC3643A43E6574EE65 /* AdminMove.swift */,
+				C8B19D6902BAAF59259BA7A9 /* AppZapApp.swift */,
+				C0A452BE17D22A2A4FF0C55E /* Assets.xcassets */,
+				60A3D6987C7E1B6B4EE5A414 /* Info.plist */,
+				920B502F674E794526C9E0EA /* PrivilegedJob.swift */,
+				D14195DEFD19D1EA69F6A24B /* UninstallScanner.swift */,
+				6792FBE059CC6F7E69DB13F2 /* WorkspaceView.swift */,
+				23C1A28B844D8039CD70B4F5 /* ZapArtwork.swift */,
+				D3A42A3CBA232EEAA30D2050 /* ZapHistory.swift */,
+				5B1E40911ACE5267F693605C /* ZapHistoryView.swift */,
+				F6FA9825057B1AE1A187131B /* Resources */,
+			);
+			path = AppZap;
+			sourceTree = "<group>";
+		};
+		F6FA9825057B1AE1A187131B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				879C7EA4FCC478DCF1DECBFC /* Zap.wav */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C4F3C732C0AC1C37D052C6A3 /* AppZap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E0DAD0AE8425CD605AB57100 /* Build configuration list for PBXNativeTarget "AppZap" */;
+			buildPhases = (
+				679EA40A3D50C0FB63E148DF /* Sources */,
+				17BF3E3B751320281080000C /* Resources */,
+				32C54A65D8885EBE3111B96A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppZap;
+			packageProductDependencies = (
+				ADED85A1B04E2A2E4097A667 /* Sparkle */,
+			);
+			productName = AppZap;
+			productReference = E67DDEF53D80960784695E16 /* AppZap.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A4A3EAD2D033F1B4BC156FB6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C4F3C732C0AC1C37D052C6A3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F58896FB7C49EF574BBE7B2B /* Build configuration list for PBXProject "AppZap" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 299ACBA026A8B237FAF4F443;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				28613F6513A58FCFCAC06C82 /* XCRemoteSwiftPackageReference "Sparkle" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6BF813D61F4C1ED288251A54 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C4F3C732C0AC1C37D052C6A3 /* AppZap */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		17BF3E3B751320281080000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF9121EF3D904F85BEA0F2E8 /* Assets.xcassets in Resources */,
+				EB1542C40F4E4D59A1AEC0F9 /* Zap.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		679EA40A3D50C0FB63E148DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F65EA86291444621228CEA6C /* AdminMove.swift in Sources */,
+				0BF06CC45E00D0D994EAE14E /* AppZapApp.swift in Sources */,
+				FE7CDCEF8FB6C948F25CBDBC /* PrivilegedJob.swift in Sources */,
+				2C04195132A40B58547879BC /* UninstallScanner.swift in Sources */,
+				F91EF4D3645D7E2991A6DD91 /* WorkspaceView.swift in Sources */,
+				8A9F1C5501790F02BA9D9F12 /* ZapArtwork.swift in Sources */,
+				B7DAE53870CA1445BCDD037D /* ZapHistory.swift in Sources */,
+				16CE653216CC8DB3AD844430 /* ZapHistoryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		48E17C9436DEAF7483C39362 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		52C3D33EA5220592F7D86091 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPZAP_UPDATE_PUBLIC_KEY = "j80nK1T8K6No7ufDCSzNh1ZY4Hpi29OXmk4t/2+PoOs=";
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 8;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AppZap/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motomatic.AppZap;
+				PRODUCT_NAME = AppZap;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9CC940824CCB7F3609CDB69E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 8;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AppZap/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motomatic.AppZap;
+				PRODUCT_NAME = AppZap;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E2B73932A553EF6EAD04EA0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E0DAD0AE8425CD605AB57100 /* Build configuration list for PBXNativeTarget "AppZap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CC940824CCB7F3609CDB69E /* Debug */,
+				52C3D33EA5220592F7D86091 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F58896FB7C49EF574BBE7B2B /* Build configuration list for PBXProject "AppZap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2B73932A553EF6EAD04EA0A /* Debug */,
+				48E17C9436DEAF7483C39362 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		28613F6513A58FCFCAC06C82 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = exactVersion;
+				version = 2.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		ADED85A1B04E2A2E4097A667 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 28613F6513A58FCFCAC06C82 /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A4A3EAD2D033F1B4BC156FB6 /* Project object */;
+}
